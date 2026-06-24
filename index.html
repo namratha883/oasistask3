@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Web App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <div>
+            <h1>📝 TO-DO</h1>
+            <h2>WEB APP</h2>
+
+            <p>
+                Organize your daily tasks efficiently with a modern productivity dashboard.
+                Add, edit, complete, and manage tasks while tracking your progress.
+            </p>
+        </div>
+
+        <div class="icon-box">🚀</div>
+
+    </div>
+
+    <div class="main">
+
+        <h1 class="title">🚀 TO-DO WEB APP</h1>
+
+        <div class="welcome-card">
+            <h2>Welcome Back 👋</h2>
+            <p>Stay productive and achieve your goals one task at a time.</p>
+        </div>
+
+        <div class="task-form">
+            <input type="text" id="taskInput" placeholder="Enter a task...">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+        </div>
+
+        <div class="sections">
+
+            <div class="task-section">
+                <h2>📌 Pending Tasks</h2>
+                <div id="pendingTasks"></div>
+            </div>
+
+            <div class="task-section">
+                <h2>✅ Completed Tasks</h2>
+                <div id="completedTasks"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
